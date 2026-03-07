@@ -1,0 +1,29 @@
+library_management/
+├── manage.py
+├── library_management/          # Project Configuration
+│   ├── __init__.py
+│   ├── settings.py              # Configuration for DB and Apps
+│   ├── urls.py                  # Main URL routing (Entry point)
+│   └── wsgi.py
+├── apps/                        # Custom Apps Folder
+│   ├── __init__.py
+│   ├── accounts/                # USERS & ROLES Tables
+│   │   ├── migrations/
+│   │   ├── models.py
+│   │   ├── serializers.py
+│   │   ├── urls.py
+│   │   └── views.py
+│   ├── catalog/                 # BOOKS Table
+│   │   ├── migrations/
+│   │   ├── models.py
+│   │   ├── serializers.py
+│   │   ├── urls.py
+│   │   └── views.py
+│   └── circulation/             # TRANSACTIONS Table
+│       ├── migrations/
+│       ├── models.py
+│       ├── serializers.py
+│       ├── services.py          # Business logic (checkout/return)
+│       ├── urls.py
+│       └── views.py
+└── requirements.txt
